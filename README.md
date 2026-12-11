@@ -96,3 +96,29 @@ The loan status encoding requires confirmation from the dataset documentation be
 Ananya Sonnale
 
 Aspiring Data Analyst | SQL | Power BI | Data Analytics
+
+
+
+## SQL Analysis Results
+
+### 1. Data Validation
+![Data Validation](Data_Validation.png.png)
+
+### 2. Overall Loan KPIs
+![Overall Loan KPIs](Overall_Loan_KPIs.png.png)
+
+### 3. Loan Status Analysis
+![Loan Status Analysis](Loan_Status_Analysis.png.png)
+
+### 4. Loan Grade Analysis
+![Loan Grade Analysis](Loan_Grade_Analysis.png.png)
+
+### 5. Loan Purpose Analysis
+![Loan Purpose Analysis](Loan_Purpose_Analysis.png.png)
+
+### 6. Borrower Income Analysis
+![Income Analysis](Income_Analysis.png.png)
+
+### 7. Financial Performance Analysis
+![Financial Analysis](Financial_Analysis.png.png)
+
